@@ -27,6 +27,10 @@ cd custom-icon-badges
 yarn install-all
 ```
 
+### Testing the server
+
+Run `yarn test-server` from the repository root with Node.js 18 or newer. This compiles the server and runs the tests in `test/server` with the Node.js test runner. The icon tests run locally without a database or a running server.
+
 ### Config vars
 
 To work with a database, add a `.env` file in the root directory with the following:

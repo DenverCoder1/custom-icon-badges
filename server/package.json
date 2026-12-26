@@ -27,7 +27,7 @@
   "scripts": {
     "start": "node dist/index.js",
     "build": "yarn install && yarn tsc",
-    "test": "exit 0",
+    "test": "yarn tsc && cd ../test/server && node --test",
     "lint": "yarn eslint . --ext .ts,.tsx",
     "lint:fix": "yarn eslint . --ext .ts,.tsx --fix"
   }

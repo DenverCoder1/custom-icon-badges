@@ -46,6 +46,7 @@
     "start": "cd server && yarn start",
     "build": "yarn install && react-scripts build && (cd server && yarn build)",
     "test": "react-scripts test --transformIgnorePatterns 'node_modules/(?!(react-github-btn|react-bootstrap))'",
+    "test-server": "cd server && yarn test",
     "eject": "react-scripts eject",
     "lint": "yarn eslint . --ext .ts,.tsx && cd server && yarn lint",
     "lint:fix": "yarn eslint . --ext .ts,.tsx --fix && cd server && yarn lint:fix",
